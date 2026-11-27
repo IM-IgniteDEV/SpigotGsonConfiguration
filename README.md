@@ -1,3 +1,5 @@
+More free plugins and libraries from Ignited Studios: https://ignitedstudios.dev/free
+
 Small util for GSON serialized configs.
 
 
